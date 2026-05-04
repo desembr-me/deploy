@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="containerkontak">
+        <!--Navbar-->
+        <div class="navbar">
+            <ul class="ulnav">
+                <li class="linav"><a href="index.html" class="a-nav">Home</a></li>
+                <li class="linav"><a href="service.html" class="a-nav">Service</a> </li>
+                <li class="linav"><a href="aboutus.html" class="a-nav">Tentang Kami</a> </li>
+                <li class="linav"><a href="contactus.html" class="a-nav">Kontak Kami</a> </li>
+            </ul>
+        </div>
+</body>
+<body class="bodykontak">
+    <div class="page" id="page-contact">
+  <div class="page-header">
+    <h2>Kontak Kami</h2>
+  </div>
+  <div class="contact-wrap">
+    <div class="contact-info">
+      <h3>Informasi Kontak</h3>
+      <p>Kami siap membantu kamu dan kucingmu! Hubungi kami melalui salah satu cara berikut.</p>
+      <div class="info-item">
+
+        <div>
+          <div class="info-label">Alamat</div>
+          <div class="info-value">Jl. Kucing Bahagia No. 12, Makassar</div>
+        </div>
+      </div>
+      <div class="info-item">
+
+        <div>
+          <div class="info-label">Telepon / WhatsApp</div>
+          <div class="info-value">+62 812-3456-7890</div>
+        </div>
+      </div>
+      <div class="info-item">
+
+        <div>
+          <div class="info-label">Email</div>
+          <div class="info-value">hello@salonkucing.id</div>
+        </div>
+      </div>
+      <div class="info-item">
+    
+        <div>
+          <div class="info-label">Jam Operasional</div>
+          <div class="info-value">Senin–Sabtu: 09.00–18.00 WITA</div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form">
+      <h3>Kirim Pesan</h3>
+      <div class="success-banner" id="successBanner">
+        Pesan berhasil dikirim! Kami akan menghubungi kamu segera.
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Nama Lengkap</label>
+          <input type="text" id="cName" placeholder="Nama kamu">
+          <div class="error-msg" id="nameErr">Nama wajib diisi</div>
+        </div>
+        <div class="form-group">
+          <label>Nomor HP / WA</label>
+          <input type="tel" id="cPhone" placeholder="08xxxxxxxxxx">
+          <div class="error-msg" id="phoneErr">Nomor HP tidak valid (min 10 digit)</div>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="cEmail" placeholder="email@kamu.com">
+        <div class="error-msg" id="emailErr">Email tidak valid</div>
+      </div>
+      <div class="form-group">
+        <label>Pesan</label>
+        <textarea id="cMsg" placeholder="Ceritakan tentang kucing kamu atau pertanyaan lainnya..."></textarea>
+        <div class="error-msg" id="msgErr">Pesan wajib diisi</div>
+      </div>
+      <button class="btn-primary" style="width:100%" onclick="submitForm()">Kirim Pesan </button>
+    </div>
+  </div>
+</div>
+
+ <div class="footer">
+       <h6>asistensi_CCA 206</h6>
+    </div>
+
+        <script src="scripts.js"></script>
+</body>
+
+</html>
